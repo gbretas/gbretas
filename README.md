@@ -13,6 +13,9 @@ I'm a CTO in Brazil and I still ship code. Most of it is email infrastructure, p
 
 ### Merged upstream
 
+- **[laravel/framework](https://github.com/laravel/framework/pull/63235)**: failed `whereNot()` assertions now show the array values instead of just `Array`.
+- **[agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat/pull/3834)**: the message box stays above the tab bar on Android tablets, even with a floating keyboard.
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code/pull/66557)**: the iOS thread header now labels the “Open in Devin” action.
 - **[pingdotgg/t3code](https://github.com/pingdotgg/t3code/pull/66571)**: local pages opened in the iOS app keep their fixed bottom bars on screen.
 - **[googleads/googleads-python-lib](https://github.com/googleads/googleads-python-lib/pull/554)**: Google's Ad Manager client lets you choose how often it checks if a report is ready.
 
