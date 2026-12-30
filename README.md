@@ -16,6 +16,7 @@ I'm a CTO in Brazil and I still ship code. Most of it is email infrastructure, p
 | Project | Contribution |
 | --- | --- |
 | [CPython](https://github.com/python/cpython) | [Backport an SSL crash fix to Python 3.14](https://github.com/python/cpython/pull/165061) |
+| [Symfony Mailer](https://github.com/symfony/mailer) | [Reproduced and reported duplicate deliveries during SMTP failover](https://github.com/symfony/symfony/issues/71017) · [Fix by @pouya1364](https://github.com/symfony/symfony/pull/71042) |
 | [Laravel](https://github.com/laravel/framework) | [Show array values when a `whereNot()` assertion fails](https://github.com/laravel/framework/pull/63235) |
 | [OpenClaw](https://github.com/openclaw/openclaw) | [Keep chat history readable when an automation is renamed](https://github.com/openclaw/openclaw/pull/234357) |
 | [T3 Code](https://github.com/pingdotgg/t3code) | [Keep bottom bars visible on iOS](https://github.com/pingdotgg/t3code/pull/66571) and [label the “Open in Devin” action](https://github.com/pingdotgg/t3code/pull/66557) |
