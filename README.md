@@ -11,13 +11,19 @@ I'm a CTO in Brazil and I still ship code. Most of it is email infrastructure, p
   <a href="https://github.com/gbretas/env2json"><img src="assets/env2json.svg" width="390" alt="env2json: a Go CLI that turns a .env file into JSON."></a>
 </p>
 
-### Merged upstream
+### Projects I’ve contributed to
 
-- **[laravel/framework](https://github.com/laravel/framework/pull/63235)**: failed `whereNot()` assertions now show the array values instead of just `Array`.
-- **[agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat/pull/3834)**: the message box stays above the tab bar on Android tablets, even with a floating keyboard.
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code/pull/66557)**: the iOS thread header now labels the “Open in Devin” action.
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code/pull/66571)**: local pages opened in the iOS app keep their fixed bottom bars on screen.
-- **[googleads/googleads-python-lib](https://github.com/googleads/googleads-python-lib/pull/554)**: Google's Ad Manager client lets you choose how often it checks if a report is ready.
+| Project | Contribution |
+| --- | --- |
+| [CPython](https://github.com/python/cpython) | [Backport an SSL crash fix to Python 3.14](https://github.com/python/cpython/pull/165061) |
+| [Laravel](https://github.com/laravel/framework) | [Show array values when a `whereNot()` assertion fails](https://github.com/laravel/framework/pull/63235) |
+| [OpenClaw](https://github.com/openclaw/openclaw) | [Keep chat history readable when an automation is renamed](https://github.com/openclaw/openclaw/pull/234357) |
+| [T3 Code](https://github.com/pingdotgg/t3code) | [Keep bottom bars visible on iOS](https://github.com/pingdotgg/t3code/pull/66571) and [label the “Open in Devin” action](https://github.com/pingdotgg/t3code/pull/66557) |
+| [Google Ad Manager for Python](https://github.com/googleads/googleads-python-lib) | [Let callers set how often the client checks for a finished report](https://github.com/googleads/googleads-python-lib/pull/554) |
+| [Domain Connect](https://github.com/Domain-Connect/Templates) | [Add email authentication templates for EverInbox](https://github.com/Domain-Connect/Templates/pull/642) |
+| [Agentes Chat](https://github.com/agentes-chat/agentes-chat) | [Keep the message box above the tab bar on Android tablets](https://github.com/agentes-chat/agentes-chat/pull/3834) |
+
+[See all my merged pull requests in other projects →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Agbretas+-user%3Agbretas+is%3Apublic)
 
 ### Haval H6 MK4
 
